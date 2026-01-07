@@ -1,0 +1,13 @@
+  {
+    "AWSEBDockerrunVersion": "1",
+    "Image": {
+      "Name": "player-a-uri",
+      "Update": "true"
+    },
+    "Ports": [
+      {
+        "ContainerPort": "80"
+      }
+    ]
+  }
+
